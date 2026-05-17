@@ -1,0 +1,41 @@
+/* Основні кольори проекту [cite: 130, 134] */
+:root {
+    --black: #000000;
+    --dark-blue: #0A192F;
+    --blue: #1E3A8A;
+    --white: #FFFFFF;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Кастомні класи кольорів фону */
+.bg-dark-blue {
+    background-color: var(--dark-blue) !important;
+}
+
+.bg-dark-custom {
+    background-color: #111111 !important;
+}
+
+.bg-blue-custom {
+    background-color: var(--blue) !important;
+}
+
+/* Стилізація головного банера */
+.hero-section {
+    /* Додав заглушку з м'ячем для спортивної атмосфери [cite: 64] */
+    background: linear-gradient(rgba(10, 25, 47, 0.7), rgba(0, 0, 0, 0.9)), 
+                url('https://images.unsplash.com/photo-1518605368461-1e1e12727d97?q=80&w=1920&auto=format&fit=crop') no-repeat center center;
+    background-size: cover;
+    min-height: 60vh;
+}
+
+/* Стилізація кнопок */
+.btn-outline-light:hover {
+    color: var(--dark-blue);
+    font-weight: bold;
+}
